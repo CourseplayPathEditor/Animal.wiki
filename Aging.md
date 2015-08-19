@@ -1,0 +1,1 @@
+build a system were the animals get a age, this could be a random age wen you buy a animal or a fixed age when you breed it your self.
